@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramenku</title>
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="jualStyle.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark main-color">
+    <div class="container-fluid">
+        <a class="navbar-brand me-auto" href="#">Ramenku</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Promo</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-cart"></i> Keranjang
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="text-light">Welcome in MyRamenku</h1>
+        <p class="text-light mb-4">Temukan Makanan Di Ramenku</p>
+        <!-- Input Group -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group input-group-lg">
+                    <select class="form-control" id="inputGroupSelect04">
+                        <option selected>Pilihan Ramen Kami</option>
+                        <option value="1">Spicy shoyu Ramen</option>
+                        <option value="2">Sup Mie Tomyam</option>
+                        <option value="3">Rabboki</option>
+                    </select>
+                    <button class="btn btn-outline-warning text-light" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--Promo-->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Promo Ramenku</h2>
+        <div class="row justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="ramen.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Special offer: Spicy Shoyu Ramen
+                        </h5>
+                        <p class="card-text">
+                            Ramen disajikan dengan mie dan daging ayam, telur, seafood, dan rumput laut rasanya pedas gurih dan lezat.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 2 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="Noodles Photos - Download Free High-Quality Pictures _ Freepik.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Happy Hour: 20% DISKON!!!
+                        </h5>
+                        <p class="card-text">
+                            Sup mie tomyam disajikan dengan kuah pedas asam dan diberi udang segar, telur rebus dan diberi sayur brokoli atau pakcoy.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 3 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="rabboki.jpg" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Good News for You 15% off your ramen
+                        </h5>
+                        <p class="card-text">
+                        Rabboki memiliki rasa yang khas, yaitu pedas, gurih, dan sering kali sedikit manis karena saus ghocujang (korean chilli paste) yang kaya rasa.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Section Pelayanan-->
+<div class="container-fluid py-5 pelayanan">
+    <div class="container">
+        <h2 class="text-center text-light mb-5">Kami Melayani Pembayaran</h2>
+
+        <div class="row justify-content-center text-center text-light">
+
+            <!-- Delivery -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                         <i class="bi bi-bicycle fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">CASH</h5>
+                <p class="text-light">Cash memberi fleksibilitas, kami pastikan transaksi berjalan lancar.</p>
+            </div>
+
+            <!-- Take Away -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cart3"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">Qris</h5>
+                <p class="text-light">Bayar tanpa repot, cukup gunakan QRIS di sini.</p>
+            </div>
+
+            <!-- Dine In -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cup-straw fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">DEBIT</h5>
+                <p class="text-light">Bayar lebih praktis, cukup gesek kartu debit Anda.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Section Product -->
+
+<div class="container-fluid py-5 menu-favorit best">
+    <div class="container">
+        <h2 class="text-center mb-5">Yang Paling Banyak Dibeli</h2>
+
+        <div class="row justify-content-center">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="ramen telurr.jpg" class="card-img-top" alt="Sport Sandal" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Ramen Naruto </h5>
+                        <p class="card-text text-muted small">Ramen ini memiliki rasa gurih ini diperkarya oleh berbagai topping yang memberikan kombinasi tesktur dan rasa yang seimbang.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 49.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="Seafood Ramen.jpg" class="card-img-top" alt="Casual Black Sandal" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Seafood Ramen</h5>
+                        <p class="card-text text-muted small">seafood ramen ini makanan laut hidangan ini tampaknya kreasi rumahan atau spesialisasi restoran tertentu karena penampilannya yang unik.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 61.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="Chicken Ramen (2).jpg" class="card-img-top" alt="Brown Modern Sanda" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Chicken Ramen</h5>
+                        <p class="card-text text-muted small">Ramen ini memiliki rasa kuah yang gurih dan kemungkinan berbasis kaldu ayam kuah ini juga memiliki khas rasa dari shoyu atau kecap asin dan diisi toping ayam dan nori.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 43.0000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="ramen nori.jpg" class="card-img-top" alt="Tofu Rice" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #0a0a0a;">Ramen Chicken Katsu</h5>
+                        <p class="card-text text-muted small">Ramen chicken katsu ini toppingnya yang terdiri dari mie ramen dalam kaldu gurih yang dilengakapi dengan potongan ayam goreng tepung (katsu), telur rebus, rumput laut, dan jamur kuping.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 59.000</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tombol -->
+        <div class="text-center mt-3">
+            <button class="btn btn-warning btn-lg text-light px-4">Lihat Lainnya</button>
+        </div>
+
+    </div>
+</div>
+<!--testi-->
+<div class="container-fluid py-5 testimony">
+    <div class="container">
+        <h2 class="text-center text-light mb-2">Apa Kata Customer</h2>
+        <p class="text-center mb-5" style="color: rgba(128, 170, 206, 0.6); font-size: 0.95rem;">Kepuasan pelanggan adalah prioritas kami</p>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Makanan</h5>
+                    <div class="author">— abdul Azis</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Makan di My Resto rasanya puas banget! Makanannya enak, porsinya pas, dan harganya ramah di kantong pelajar. Tempatnya juga nyaman.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Adminya gercep</h5>
+                    <div class="author">— Bagas Saputra</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Pelayanannya di restoran ini sangat profesional dan ramah. staf melayani dengan sopan serta sigap dalam memenuhi kebutuhan pelanggan.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Tempat Makan</h5>
+                    <div class="author">— Rahma</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                    </div>
+                    <p>Interior restoran modern dan estetik sangat cocok untuk bersantap bersama keluarga maupun rekan.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Kasir</h5>
+                    <div class="author">— Andi Pratama</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Pelayanannya kasir sangat ramah dan profesional dalam melayani proses pembayaran.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Delivery</h5>
+                    <div class="author">— Serly</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Layanan delivery sangat cepat dan tepat waktu. sehingga pesanan diterima dalam kondisi baik dan rapi. </p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Take Away</h5>
+                    <div class="author">— Fajar adi</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Layanan take away sangat praktis dan cepat pesanan dikemas dengan rapi sehingga tetap higienis dan aman saat dibawa pulang.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Reservasi-->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-2">Reservasi</h2>
+        <p class="text-center text-muted mb-5">Jangan sampai kehabisan ramen. Ayo beli !!!</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Nama</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">No. Kontak</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Tanggal</label>
+                    <input type="number" class="form-control">
+                </div>
+
+                <div class="d-grid">
+                    <button class="btn btn-warning text-light">Reservasi</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION FOOTER -->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class=" text-light py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Restoran Saya</h5>
+                <p class="text-muted small"> nyaman, dan harga terjangkau 
+                    <br>
+                untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Produk</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Promo</a></li>
+                    <li><a href="#" class="text-muted text-decoration-none">Reservasi</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Sakura No. 10, Mojokerto</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 765 9012 4531</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>Ramenku@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2026 Restoran saya. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
